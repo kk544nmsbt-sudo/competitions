@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <meta name="description" content="Prize draws still open, plus any wins.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Competitions">
+  <meta name="theme-color" content="#143528">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <title>Competitions</title>
+  <style>
+    :root {
+      --ink: #1a241c;
+      --muted: #5c665e;
+      --bg: #f6efe4;
+      --card: #fffaf3;
+      --line: #e4d6c3;
+      --green: #143528;
+      --green-mid: #1f4d38;
+      --green-deep: #0c2419;
+      --gold: #c9a227;
+      --gold-soft: #f6e7b8;
+      --cream: #fff6d8;
+      --warn: #9b1d1d;
+      --ok: #0f6b57;
+      --ok-bg: #e5f4ef;
+      --won: #7a5a10;
+      --won-bg: #f6e7b8;
+      --shadow: 0 1px 3px rgba(20, 53, 40, 0.08);
+      --radius: 16px;
+      --serif: Georgia, "Palatino Linotype", Palatino, "Times New Roman", serif;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+      background:
+        radial-gradient(900px 320px at 50% -80px, rgba(201, 162, 39, 0.18) 0%, transparent 70%),
+        var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      font-size: 1.05rem;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+    .page { max-width: 44rem; margin: 0 auto; padding: 1.15rem 0.95rem 2.4rem; }
+    h1, h2, h3 { font-family: var(--serif); line-height: 1.15; }
+    p, li, a { overflow-wrap: anywhere; }
+    p { margin: 0 0 0.7rem; }
+    p:last-child { margin-bottom: 0; }
+
+    header.hero {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(165deg, var(--green-deep) 0%, var(--green) 55%, var(--green-mid) 100%);
+      color: #fffaf3;
+      padding: 1.4rem 1.15rem 1.25rem;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      margin-bottom: 1.1rem;
+      border-bottom: 6px solid var(--gold);
+    }
+    header.hero::after {
+      content: "";
+      position: absolute;
+      right: -1.15rem;
+      top: -1.15rem;
+      width: 6.2rem;
+      height: 6.2rem;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 35%, #ffe8a3, var(--gold) 58%, #a67c12);
+      box-shadow: 0 0 0 10px rgba(201, 162, 39, 0.18);
+    }
+    header.hero h1,
+    header.hero p,
+    header.hero .stats {
+      position: relative;
+      z-index: 1;
+    }
+    header.hero h1 {
+      font-size: clamp(1.8rem, 8vw, 2.5rem);
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      margin: 0 0 0.45rem;
+      padding-right: 4.2rem;
+    }
+    header.hero .lede {
+      margin: 0;
+      color: var(--gold-soft);
+      font-size: 1.02rem;
+      padding-right: 4.2rem;
+      max-width: 34rem;
+    }
+    .stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin: 0.9rem 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .stats li {
+      background: rgba(255, 250, 243, 0.14);
+      border: 1px solid rgba(255, 250, 243, 0.28);
+      border-radius: 999px;
+      padding: 0.18rem 0.75rem;
+      font-size: 0.92rem;
+      font-weight: 650;
+    }
+    .stats li.total {
+      background: var(--gold);
+      color: #2a1a00;
+      border-color: var(--gold);
+    }
+
+    section.panel {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.05rem 1.05rem 1.1rem;
+      margin-bottom: 0.9rem;
+    }
+    .panel-head { display: flex; align-items: baseline; gap: 0.6rem; margin: 0 0 0.85rem; }
+    .panel-head h2 { margin: 0; font-size: 1.4rem; color: var(--green-deep); }
+    .count {
+      margin-left: auto;
+      background: var(--green);
+      color: #fff;
+      font-weight: 700;
+      border-radius: 999px;
+      padding: 0.05rem 0.65rem;
+      font-size: 0.9rem;
+      white-space: nowrap;
+    }
+    .note { color: var(--muted); font-size: 0.98rem; margin: 0 0 0.85rem; }
+
+    article.item {
+      border-top: 1px solid var(--line);
+      padding: 1rem 0 0.15rem;
+    }
+    article.item:first-of-type { border-top: 0; padding-top: 0.1rem; }
+    .item-top { margin: 0 0 0.35rem; }
+    article.item h3 { font-size: 1.18rem; margin: 0 0 0.15rem; }
+    .prize { color: var(--muted); margin: 0 0 0.35rem; }
+    .marker {
+      margin: 0 0 0.5rem;
+      font-size: 0.88rem;
+      font-weight: 650;
+      color: #5c4a2e;
+    }
+    .facts { list-style: none; margin: 0 0 0.7rem; padding: 0; }
+    .facts li {
+      display: grid;
+      grid-template-columns: 6.2rem minmax(0, 1fr);
+      gap: 0.35rem 0.6rem;
+      padding: 0.38rem 0;
+      border-top: 1px solid var(--line);
+      font-size: 0.95rem;
+    }
+    .facts li:first-child { border-top: 0; }
+    .facts .lbl { color: var(--muted); }
+    .facts .val { font-weight: 650; }
+    .badge {
+      display: inline-block;
+      border-radius: 999px;
+      padding: 0.12rem 0.58rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      background: var(--ok-bg);
+      color: var(--ok);
+      white-space: nowrap;
+    }
+    .badge.won { background: var(--won-bg); color: var(--won); }
+    .badge.unknown { background: #efe4d4; color: #5c4a2e; }
+    .comp-link { margin: 0 0 0.35rem; }
+    .comp-link a {
+      color: var(--green-mid);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .comp-link a:hover, .comp-link a:focus-visible { text-decoration: underline; }
+
+    footer { text-align: center; color: var(--muted); font-size: 0.95rem; padding: 0.5rem 0.5rem 0; }
+    footer p { margin: 0.35rem 0; }
+    .small-print { font-size: 0.82rem; }
+    .share-bar { margin: 0.8rem auto 0; }
+    .share-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; margin-top: 0.6rem; }
+    .share-btn, .open-browser {
+      font: inherit; font-weight: 700; font-size: 0.95rem;
+      border-radius: 999px; padding: 0.5rem 1.1rem;
+      border: 2px solid var(--green); text-decoration: none; cursor: pointer;
+    }
+    .share-btn { background: var(--green); color: #fffaf3; }
+    .open-browser { background: transparent; color: var(--green-deep); }
+    .share-url { margin: 0.5rem 0 0; font-size: 0.78rem; word-break: break-all; }
+    .share-status { min-height: 1.2em; margin: 0.2rem 0 0; font-weight: 700; color: var(--ok); }
+    #open, #won { scroll-margin-top: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <h1>Competitions</h1>
+      <p class="lede">Prize draws still open, plus any wins. Last updated 1 December 2026.</p>
+      <ul class="stats">
+        <li>41 open</li>
+        <li>0 won</li>
+        <li class="total">60 entered so far</li>
+      </ul>
+    </header>
+
+    <section class="panel" id="open">
+      <div class="panel-head">
+        <h2>Still open</h2>
+        <span class="count">41</span>
+      </div>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>The Weekend Pages: Win £1,000 in time for Christmas</h3>
+          <p class="prize">£1,000 cash</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">28 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">1 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://theweekendpages.co.uk/competitions/%F0%9F%8E%84-win-1000-in-time-for-christmas-%F0%9F%8E%81/" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>SheerLuxe: CHARLES &amp; KEITH</h3>
+          <p class="prize">£500 voucher</p>
+          <p class="marker">Entry not confirmed</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">22 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">2 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://sheerluxe.com/win/2026/10/win-ps500-to-spend-at-charles-keith" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>Wanderlust Life £250 Christmas shopping spree</h3>
+          <p class="prize">£250 voucher</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">25 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">2 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://wanderlustlife.co.uk/pages/win-a-250-christmas-shopping-spree" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>The Sauce x Arcus</h3>
+          <p class="prize">1 of 2 £500 dining/drinks tabs, Arcus rooftop Bloomsbury</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">25 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">3 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://thesaucemag.com/arcus-competition/" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>The Handbook x BON CHARGE</h3>
+          <p class="prize">Red Light Face Mask worth £275</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">29 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">3 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://www.thehandbook.com/win/win-a-bon-charge-red-light-face-mask-worth-275/" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>Country &amp; Town House: Temple House Estate stay</h3>
+          <p class="prize">2 nights, Gardener&#x27;s Cottage, Sligo</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">30 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">3 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://www.countryandtownhouse.com/competitions/hotel-of-the-week-4" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>Craghoppers x National Trust Holidays</h3>
+          <p class="prize">£500 NT holiday + £500 Craghoppers kit</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">27 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">4 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://www.craghoppers.com/competition/" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>The Handbook x The Stafford London</h3>
+          <p class="prize">Michelin-starred Alpine igloo dinner for two + Classic King overnight</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">29 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">4 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://www.thehandbook.com/win/win-a-michelin-starred-dinner-and-overnight-stay-at-this-5-star-hotel/" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>SheerLuxe: Party Wardrobe (Never Fully Dressed)</h3>
+          <p class="prize">£500 Never Fully Dressed gift card</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">21 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">6 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://sheerluxe.com/win/2026/11/win-ps500-to-spend-on-your-party-wardrobe" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>Official London Theatre: Matthew Bourne&#x27;s Cinderella</h3>
+          <p class="prize">2 tickets at Sadler&#x27;s Wells + £100 Bellanger voucher</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">23 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">6 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://officiallondontheatre.com/webforms/win-a-pair-of-tickets-to-matthew-bournes-cinderella-plus-a-100-voucher-for-bellanger/" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>SheerLuxe: Pan Pacific London stay</h3>
+          <p class="prize">Overnight stay for 2 with dinner, breakfast, champagne, spa</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">20 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">7 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://sheerluxe.com/win/2026/10/win-an-overnight-stay-for-two-at-pan-pacific-london" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>SheerLuxe: Chelsea Peers</h3>
+          <p class="prize">£500 gift card</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">22 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">7 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://sheerluxe.com/win/2026/10/win-ps500-to-spend-at-chelsea-peers" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>SheerLuxe: 100,000 Virgin Points</h3>
+          <p class="prize">100,000 Virgin Points + Headliner lip stain (runners-up prizes too)</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">20 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">9 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://sheerluxe.com/win/2026/10/win-100000-virgin-points-a-headliner-wonder-blading-all-day-lip-stain" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>Nina Campbell Christmas giveaway</h3>
+          <p class="prize">Christmas stocking worth £700+</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">19 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">10 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://shop.ninacampbell.com/pages/nina-campbell-christmas-giveaway" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>Thompson &amp; Morgan autumn win</h3>
+          <p class="prize">£500 voucher</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">26 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">10 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://www.thompson-morgan.com/autumn26win" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>Good Food Guide x National Trust Holidays</h3>
+          <p class="prize">£500 National Trust Holidays voucher</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">27 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">10 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://www.thegoodfoodguide.co.uk/section/national-trust-prize-draw" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>Suttons autumn win</h3>
+          <p class="prize">1 of 2 £300 Suttons vouchers</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">27 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">10 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://www.suttons.co.uk/win26autumn" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>Foodism: Indri Trini single malt whisky gift set</h3>
+          <p class="prize">Whisky gift set + 2 glasses</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">30 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">11 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://foodism.co.uk/competition/win-indri-single-malt/" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>SciFiNow: Interview With The Vampire S1-3 Blu-ray</h3>
+          <p class="prize">Blu-ray box set</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">30 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">12 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://www.scifinow.co.uk/competitions/win-interview-with-the-vampire-seasons-1-3-on-blu-ray" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>SheerLuxe: Fenty Beauty</h3>
+          <p class="prize">£750 of Fenty Beauty products</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">20 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">14 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://sheerluxe.com/win/2026/11/win-ps750-worth-of-fenty-beauty-products" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>High Life North: January date night at The Ivy Asia, Newcastle</h3>
+          <p class="prize">Dinner and drinks for 2 (£300)</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">19 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">16 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://highlifenorth.com/competitions/win-a-january-date-night-at-the-ivy-asia-newcastle" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>SBS Hair: Samsung 65&quot; 4K Smart TV</h3>
+          <p class="prize">Samsung 65&quot; 4K TV worth £450+</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">28 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">16 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://sbs-hair.com/christmas-competition-26-win-a-samsung-4k-tv" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>SheerLuxe: ICONIC LONDON</h3>
+          <p class="prize">£500 gift voucher</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">22 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">18 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://sheerluxe.com/win/2026/11/win-ps500-to-spend-at-iconic-london" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>High Life North: Sanco bottomless pizza voucher</h3>
+          <p class="prize">£100 Sanco voucher (Newcastle)</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">27 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">18 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://highlifenorth.com/competitions/win-a-100-sanco-bottomless-pizza-voucher" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>SheerLuxe: Philips Lumea IPL 9900 Pro</h3>
+          <p class="prize">Philips Lumea IPL 9900 Pro (£700+)</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">20 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">19 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://sheerluxe.com/win/2026/11/win-a-philips-lumea-ipl-9900-pro" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>SheerLuxe: Black Sheep Coffee</h3>
+          <p class="prize">£500 to spend at Black Sheep Coffee</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">21 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">20 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://sheerluxe.com/win/2026/11/win-ps500-to-spend-at-black-sheep-coffee" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>Audley Travel travel voucher</h3>
+          <p class="prize">£10,000 travel voucher</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">27 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">20 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://www.audleytravel.com/blog/competition" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>The Handbook x Hell&#x27;s Kitchen</h3>
+          <p class="prize">VIP dining experience for four at The Cumberland</p>
+          <p class="marker">Entry not confirmed</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">29 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">22 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://www.thehandbook.com/win/win-the-ultimate-hells-kitchen-experience/" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>The Handbook x Coppa Club</h3>
+          <p class="prize">Winter wellness escape for two (2 nights The Swan at Streatley + wellness)</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">29 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">25 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://www.thehandbook.com/win/win-a-luxury-winter-wellness-escape-for-two/" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>Laptops Direct Christmas tech bundles</h3>
+          <p class="prize">3 tech bundles (c. £1,700–£2,290)</p>
+          <p class="marker">Entry not confirmed</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">30 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">25 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://www.laptopsdirect.co.uk/content/competitions" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>SheerLuxe: Mint Velvet</h3>
+          <p class="prize">£750 gift card</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">19 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">27 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://sheerluxe.com/win/2026/11/win-ps750-to-spend-at-mint-velvet" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>SheerLuxe: Fairfax &amp; Favor</h3>
+          <p class="prize">£500 voucher</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">22 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">28 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://sheerluxe.com/win/2026/11/win-ps500-to-spend-at-fairfax-favor" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>Switzerland Tourism winter in the cities</h3>
+          <p class="prize">3 nights for 2 half board + SWISS flights (La Chaux-de-Fonds/St Gallen/Lugano)</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">25 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">31 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://www.myswitzerland.com/en-gb/microsites/international/winter-in-the-cities/competition/" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>Jim Lawrence monthly draw</h3>
+          <p class="prize">£500 gift voucher</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">26 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">31 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://www.jim-lawrence.co.uk/page/competitions" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>LANX £1,000 footwear</h3>
+          <p class="prize">£1,000 of footwear</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">26 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">31 December 2026</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://lanxshoes.com/pages/win-1000-worth-of-lanx" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>SheerLuxe: Free People</h3>
+          <p class="prize">£500 voucher</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">22 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">1 January 2027</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://sheerluxe.com/win/2026/11/win-ps500-to-spend-at-free-people" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>SheerLuxe: Sheepskin buggy kit</h3>
+          <p class="prize">Binibamba buggy kit (£500+)</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">23 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">1 January 2027</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://sheerluxe.com/win/2026/11/win-the-ultimate-sheepskin-buggy-kit-worth-over-ps500" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>Visit Bristol foodie break</h3>
+          <p class="prize">Moxy Bristol night B&amp;B for 2, food tour, Colonnade meal</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">25 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">4 January 2027</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://visitbristol.co.uk/competition/" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>The Handbook x Charlotte Tilbury advent calendar</h3>
+          <p class="prize">Advent calendar worth £170</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">30 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">18 January 2027</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://www.thehandbook.com/win/win-charlotte-tilburys-hollywood-beauty-wonderland-advent-calendar-worth-170/" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>Union Roasted: De&#x27;Longhi Rivelia coffee machine</h3>
+          <p class="prize">De&#x27;Longhi Rivelia worth £749.99 (1 of 10)</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">28 November 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">31 January 2027</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://unionroasted.com/pages/delonghi-competition" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+
+      <article class="item">
+        <div class="item-top">
+          <h3>Cruise Collective: Azamara Greek cruise</h3>
+          <p class="prize">7-night Greek Intensive cruise for two (£7,078), sails 9–16 Oct 2027</p>
+        </div>
+        <ul class="facts">
+          <li><span class="lbl">Entered</span><span class="val">1 December 2026</span></li>
+          <li><span class="lbl">Closes</span><span class="val">1 February 2027</span></li>
+          <li><span class="lbl">Outcome</span><span class="val"><span class="badge">Pending</span></span></li>
+        </ul>
+        <p class="comp-link"><a href="https://www.cruise-collective.com/competition/win-a-7-night-greek-intensive-cruise-with-azamara-cruises" target="_blank" rel="noopener">Open the competition page</a></p>
+      </article>
+    </section>
+
+    <footer>
+      <p>Last updated 1 December 2026</p>
+      <div class="share-bar">
+        <div class="share-actions">
+          <button type="button" class="share-btn" data-share>Share this page</button>
+          <a class="open-browser" href="https://kk544nmsbt-sudo.github.io/competitions/" target="_blank" rel="noopener">Open in browser</a>
+        </div>
+        <p class="share-url">https://kk544nmsbt-sudo.github.io/competitions/</p>
+        <p class="share-status" data-share-status aria-live="polite"></p>
+      </div>
+      <p class="small-print">This page lists prize draws that are still open, and any wins. Closed draws with no win are not shown. It does not include personal details.</p>
+    </footer>
+  </div>
+
+  <script>
+  var SITE_VERSION = "2026-12-01-1";
+  var PAGE_URL = "https://kk544nmsbt-sudo.github.io/competitions/";
+  (function () {
+    function checkSiteVersion() {
+      if (window.__vb) return;
+      window.__vb = true;
+      fetch("version.json?t=" + Date.now(), { cache: "no-store" })
+        .then(function (r) { return r.ok ? r.json() : Promise.reject(); })
+        .then(function (d) {
+          var v = d && d.version ? String(d.version) : "";
+          if (!v || v === SITE_VERSION) return;
+          var key = "site-reload-" + v;
+          try { if (sessionStorage.getItem(key)) return; } catch (e) {}
+          var p = new URLSearchParams(location.search);
+          if (p.get("v") === v) return;
+          try { sessionStorage.setItem(key, "1"); } catch (e) {}
+          p.set("v", v);
+          location.replace(location.pathname + "?" + p.toString() + location.hash);
+        })
+        .catch(function () {})
+        .then(function () { window.__vb = false; });
+    }
+    checkSiteVersion();
+    document.addEventListener("visibilitychange", function () {
+      if (document.visibilityState === "visible") checkSiteVersion();
+    });
+    window.addEventListener("pageshow", checkSiteVersion);
+
+    function showCopied(el) {
+      if (!el) return;
+      el.textContent = "Link copied";
+      setTimeout(function () { el.textContent = ""; }, 2000);
+    }
+    function copyPageUrl(status) {
+      var ok = function () { showCopied(status); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(PAGE_URL).then(ok).catch(function () {
+          try {
+            var t = document.createElement("textarea");
+            t.value = PAGE_URL;
+            t.setAttribute("readonly", "");
+            t.style.position = "fixed";
+            t.style.left = "-9999px";
+            document.body.appendChild(t);
+            t.select();
+            document.execCommand("copy");
+            document.body.removeChild(t);
+            ok();
+          } catch (e) {}
+        });
+      } else {
+        try {
+          var t = document.createElement("textarea");
+          t.value = PAGE_URL;
+          t.setAttribute("readonly", "");
+          t.style.position = "fixed";
+          t.style.left = "-9999px";
+          document.body.appendChild(t);
+          t.select();
+          document.execCommand("copy");
+          document.body.removeChild(t);
+          ok();
+        } catch (e) {}
+      }
+    }
+    document.querySelectorAll("[data-share]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var bar = btn.closest(".share-bar");
+        var status = bar && bar.querySelector("[data-share-status]");
+        if (navigator.share) {
+          navigator.share({ title: document.title, url: PAGE_URL }).catch(function (err) {
+            if (err && err.name === "AbortError") return;
+            copyPageUrl(status);
+          });
+        } else {
+          copyPageUrl(status);
+        }
+      });
+    });
+  })();
+  </script>
+</body>
+</html>
