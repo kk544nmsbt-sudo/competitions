@@ -1,16 +1,7 @@
 {
-  "updated": "1 December 2026",
-  "entered_total": 60,
+  "updated": "2 December 2026",
+  "entered_total": 63,
   "comps": [
-    {
-      "competition": "The Weekend Pages: Win £1,000 in time for Christmas",
-      "prize": "£1,000 cash",
-      "entered": "2026-11-28",
-      "closes": "2026-12-01",
-      "outcome": "Pending",
-      "link": "https://theweekendpages.co.uk/competitions/%F0%9F%8E%84-win-1000-in-time-for-christmas-%F0%9F%8E%81/",
-      "unconfirmed": false
-    },
     {
       "competition": "SheerLuxe: CHARLES & KEITH",
       "prize": "£500 voucher",
@@ -30,12 +21,12 @@
       "unconfirmed": false
     },
     {
-      "competition": "The Sauce x Arcus",
-      "prize": "1 of 2 £500 dining/drinks tabs, Arcus rooftop Bloomsbury",
-      "entered": "2026-11-25",
+      "competition": "Country & Town House: Temple House Estate stay",
+      "prize": "2 nights, Gardener's Cottage, Sligo",
+      "entered": "2026-11-30",
       "closes": "2026-12-03",
       "outcome": "Pending",
-      "link": "https://thesaucemag.com/arcus-competition/",
+      "link": "https://www.countryandtownhouse.com/competitions/hotel-of-the-week-4",
       "unconfirmed": false
     },
     {
@@ -48,12 +39,12 @@
       "unconfirmed": false
     },
     {
-      "competition": "Country & Town House: Temple House Estate stay",
-      "prize": "2 nights, Gardener's Cottage, Sligo",
-      "entered": "2026-11-30",
+      "competition": "The Sauce x Arcus",
+      "prize": "1 of 2 £500 dining/drinks tabs, Arcus rooftop Bloomsbury",
+      "entered": "2026-11-25",
       "closes": "2026-12-03",
       "outcome": "Pending",
-      "link": "https://www.countryandtownhouse.com/competitions/hotel-of-the-week-4",
+      "link": "https://thesaucemag.com/arcus-competition/",
       "unconfirmed": false
     },
     {
@@ -75,15 +66,6 @@
       "unconfirmed": false
     },
     {
-      "competition": "SheerLuxe: Party Wardrobe (Never Fully Dressed)",
-      "prize": "£500 Never Fully Dressed gift card",
-      "entered": "2026-11-21",
-      "closes": "2026-12-06",
-      "outcome": "Pending",
-      "link": "https://sheerluxe.com/win/2026/11/win-ps500-to-spend-on-your-party-wardrobe",
-      "unconfirmed": false
-    },
-    {
       "competition": "Official London Theatre: Matthew Bourne's Cinderella",
       "prize": "2 tickets at Sadler's Wells + £100 Bellanger voucher",
       "entered": "2026-11-23",
@@ -93,12 +75,12 @@
       "unconfirmed": false
     },
     {
-      "competition": "SheerLuxe: Pan Pacific London stay",
-      "prize": "Overnight stay for 2 with dinner, breakfast, champagne, spa",
-      "entered": "2026-11-20",
-      "closes": "2026-12-07",
+      "competition": "SheerLuxe: Party Wardrobe (Never Fully Dressed)",
+      "prize": "£500 Never Fully Dressed gift card",
+      "entered": "2026-11-21",
+      "closes": "2026-12-06",
       "outcome": "Pending",
-      "link": "https://sheerluxe.com/win/2026/10/win-an-overnight-stay-for-two-at-pan-pacific-london",
+      "link": "https://sheerluxe.com/win/2026/11/win-ps500-to-spend-on-your-party-wardrobe",
       "unconfirmed": false
     },
     {
@@ -111,30 +93,21 @@
       "unconfirmed": false
     },
     {
+      "competition": "SheerLuxe: Pan Pacific London stay",
+      "prize": "Overnight stay for 2 with dinner, breakfast, champagne, spa",
+      "entered": "2026-11-20",
+      "closes": "2026-12-07",
+      "outcome": "Pending",
+      "link": "https://sheerluxe.com/win/2026/10/win-an-overnight-stay-for-two-at-pan-pacific-london",
+      "unconfirmed": false
+    },
+    {
       "competition": "SheerLuxe: 100,000 Virgin Points",
       "prize": "100,000 Virgin Points + Headliner lip stain (runners-up prizes too)",
       "entered": "2026-11-20",
       "closes": "2026-12-09",
       "outcome": "Pending",
       "link": "https://sheerluxe.com/win/2026/10/win-100000-virgin-points-a-headliner-wonder-blading-all-day-lip-stain",
-      "unconfirmed": false
-    },
-    {
-      "competition": "Nina Campbell Christmas giveaway",
-      "prize": "Christmas stocking worth £700+",
-      "entered": "2026-11-19",
-      "closes": "2026-12-10",
-      "outcome": "Pending",
-      "link": "https://shop.ninacampbell.com/pages/nina-campbell-christmas-giveaway",
-      "unconfirmed": false
-    },
-    {
-      "competition": "Thompson & Morgan autumn win",
-      "prize": "£500 voucher",
-      "entered": "2026-11-26",
-      "closes": "2026-12-10",
-      "outcome": "Pending",
-      "link": "https://www.thompson-morgan.com/autumn26win",
       "unconfirmed": false
     },
     {
@@ -147,12 +120,30 @@
       "unconfirmed": false
     },
     {
+      "competition": "Nina Campbell Christmas giveaway",
+      "prize": "Christmas stocking worth £700+",
+      "entered": "2026-11-19",
+      "closes": "2026-12-10",
+      "outcome": "Pending",
+      "link": "https://shop.ninacampbell.com/pages/nina-campbell-christmas-giveaway",
+      "unconfirmed": false
+    },
+    {
       "competition": "Suttons autumn win",
       "prize": "1 of 2 £300 Suttons vouchers",
       "entered": "2026-11-27",
       "closes": "2026-12-10",
       "outcome": "Pending",
       "link": "https://www.suttons.co.uk/win26autumn",
+      "unconfirmed": false
+    },
+    {
+      "competition": "Thompson & Morgan autumn win",
+      "prize": "£500 voucher",
+      "entered": "2026-11-26",
+      "closes": "2026-12-10",
+      "outcome": "Pending",
+      "link": "https://www.thompson-morgan.com/autumn26win",
       "unconfirmed": false
     },
     {
@@ -171,6 +162,15 @@
       "closes": "2026-12-12",
       "outcome": "Pending",
       "link": "https://www.scifinow.co.uk/competitions/win-interview-with-the-vampire-seasons-1-3-on-blu-ray",
+      "unconfirmed": false
+    },
+    {
+      "competition": "Official London Theatre: The Choir of Man tickets",
+      "prize": "Pair of tickets to The Choir of Man (1 of 2 pairs)",
+      "entered": "2026-12-02",
+      "closes": "2026-12-13",
+      "outcome": "Pending",
+      "link": "https://officiallondontheatre.com/webforms/win-one-of-two-pairs-of-tickets-to-the-choir-of-man/",
       "unconfirmed": false
     },
     {
@@ -201,21 +201,21 @@
       "unconfirmed": false
     },
     {
-      "competition": "SheerLuxe: ICONIC LONDON",
-      "prize": "£500 gift voucher",
-      "entered": "2026-11-22",
-      "closes": "2026-12-18",
-      "outcome": "Pending",
-      "link": "https://sheerluxe.com/win/2026/11/win-ps500-to-spend-at-iconic-london",
-      "unconfirmed": false
-    },
-    {
       "competition": "High Life North: Sanco bottomless pizza voucher",
       "prize": "£100 Sanco voucher (Newcastle)",
       "entered": "2026-11-27",
       "closes": "2026-12-18",
       "outcome": "Pending",
       "link": "https://highlifenorth.com/competitions/win-a-100-sanco-bottomless-pizza-voucher",
+      "unconfirmed": false
+    },
+    {
+      "competition": "SheerLuxe: ICONIC LONDON",
+      "prize": "£500 gift voucher",
+      "entered": "2026-11-22",
+      "closes": "2026-12-18",
+      "outcome": "Pending",
+      "link": "https://sheerluxe.com/win/2026/11/win-ps500-to-spend-at-iconic-london",
       "unconfirmed": false
     },
     {
@@ -228,21 +228,21 @@
       "unconfirmed": false
     },
     {
-      "competition": "SheerLuxe: Black Sheep Coffee",
-      "prize": "£500 to spend at Black Sheep Coffee",
-      "entered": "2026-11-21",
-      "closes": "2026-12-20",
-      "outcome": "Pending",
-      "link": "https://sheerluxe.com/win/2026/11/win-ps500-to-spend-at-black-sheep-coffee",
-      "unconfirmed": false
-    },
-    {
       "competition": "Audley Travel travel voucher",
       "prize": "£10,000 travel voucher",
       "entered": "2026-11-27",
       "closes": "2026-12-20",
       "outcome": "Pending",
       "link": "https://www.audleytravel.com/blog/competition",
+      "unconfirmed": false
+    },
+    {
+      "competition": "SheerLuxe: Black Sheep Coffee",
+      "prize": "£500 to spend at Black Sheep Coffee",
+      "entered": "2026-11-21",
+      "closes": "2026-12-20",
+      "outcome": "Pending",
+      "link": "https://sheerluxe.com/win/2026/11/win-ps500-to-spend-at-black-sheep-coffee",
       "unconfirmed": false
     },
     {
@@ -255,15 +255,6 @@
       "unconfirmed": true
     },
     {
-      "competition": "The Handbook x Coppa Club",
-      "prize": "Winter wellness escape for two (2 nights The Swan at Streatley + wellness)",
-      "entered": "2026-11-29",
-      "closes": "2026-12-25",
-      "outcome": "Pending",
-      "link": "https://www.thehandbook.com/win/win-a-luxury-winter-wellness-escape-for-two/",
-      "unconfirmed": false
-    },
-    {
       "competition": "Laptops Direct Christmas tech bundles",
       "prize": "3 tech bundles (c. £1,700–£2,290)",
       "entered": "2026-11-30",
@@ -271,6 +262,15 @@
       "outcome": "Pending",
       "link": "https://www.laptopsdirect.co.uk/content/competitions",
       "unconfirmed": true
+    },
+    {
+      "competition": "The Handbook x Coppa Club",
+      "prize": "Winter wellness escape for two (2 nights The Swan at Streatley + wellness)",
+      "entered": "2026-11-29",
+      "closes": "2026-12-25",
+      "outcome": "Pending",
+      "link": "https://www.thehandbook.com/win/win-a-luxury-winter-wellness-escape-for-two/",
+      "unconfirmed": false
     },
     {
       "competition": "SheerLuxe: Mint Velvet",
@@ -291,12 +291,12 @@
       "unconfirmed": false
     },
     {
-      "competition": "Switzerland Tourism winter in the cities",
-      "prize": "3 nights for 2 half board + SWISS flights (La Chaux-de-Fonds/St Gallen/Lugano)",
-      "entered": "2026-11-25",
-      "closes": "2026-12-31",
+      "competition": "The Handbook x Kimpton Los Monteros Marbella",
+      "prize": "2-night stay for two in Marbella + dinner and cocktails (worth £1,350)",
+      "entered": "2026-12-02",
+      "closes": "2026-12-30",
       "outcome": "Pending",
-      "link": "https://www.myswitzerland.com/en-gb/microsites/international/winter-in-the-cities/competition/",
+      "link": "https://www.thehandbook.com/win/win-a-2-night-luxury-escape-to-marbella/",
       "unconfirmed": false
     },
     {
@@ -315,6 +315,15 @@
       "closes": "2026-12-31",
       "outcome": "Pending",
       "link": "https://lanxshoes.com/pages/win-1000-worth-of-lanx",
+      "unconfirmed": false
+    },
+    {
+      "competition": "Switzerland Tourism winter in the cities",
+      "prize": "3 nights for 2 half board + SWISS flights (La Chaux-de-Fonds/St Gallen/Lugano)",
+      "entered": "2026-11-25",
+      "closes": "2026-12-31",
+      "outcome": "Pending",
+      "link": "https://www.myswitzerland.com/en-gb/microsites/international/winter-in-the-cities/competition/",
       "unconfirmed": false
     },
     {
@@ -342,6 +351,15 @@
       "closes": "2027-01-04",
       "outcome": "Pending",
       "link": "https://visitbristol.co.uk/competition/",
+      "unconfirmed": false
+    },
+    {
+      "competition": "High Life North: Sandsend Retreats cottage stay",
+      "prize": "Overnight stay for two, East Hampton cottage, Sandsend (worth £400+)",
+      "entered": "2026-12-02",
+      "closes": "2027-01-05",
+      "outcome": "Pending",
+      "link": "https://highlifenorth.com/competitions/win-a-sandsend-retreats-luxury-cottage-stay-worth-over-400",
       "unconfirmed": false
     },
     {
