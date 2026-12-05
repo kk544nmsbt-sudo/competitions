@@ -1,95 +1,41 @@
 {
-  "updated": "2 December 2026",
-  "entered_total": 67,
+  "updated": "5 December 2026",
+  "entered_total": 79,
   "comps": [
     {
-      "competition": "SheerLuxe: CHARLES & KEITH",
-      "prize": "£500 voucher",
-      "entered": "2026-11-22",
-      "closes": "2026-12-02",
+      "competition": "High Life North: January date night at The Ivy Asia, Newcastle",
+      "prize": "Dinner and drinks for 2 (£300)",
+      "entered": "2026-11-19",
+      "closes": "2026-12-16",
       "outcome": "Pending",
-      "link": "https://sheerluxe.com/win/2026/10/win-ps500-to-spend-at-charles-keith",
-      "unconfirmed": true
-    },
-    {
-      "competition": "Wanderlust Life £250 Christmas shopping spree",
-      "prize": "£250 voucher",
-      "entered": "2026-11-25",
-      "closes": "2026-12-02",
-      "outcome": "Pending",
-      "link": "https://wanderlustlife.co.uk/pages/win-a-250-christmas-shopping-spree",
+      "link": "https://highlifenorth.com/competitions/win-a-january-date-night-at-the-ivy-asia-newcastle",
       "unconfirmed": false
     },
     {
-      "competition": "Country & Town House: Temple House Estate stay",
-      "prize": "2 nights, Gardener's Cottage, Sligo",
-      "entered": "2026-11-30",
-      "closes": "2026-12-03",
+      "competition": "SheerLuxe: Mint Velvet",
+      "prize": "£750 gift card",
+      "entered": "2026-11-19",
+      "closes": "2026-12-27",
       "outcome": "Pending",
-      "link": "https://www.countryandtownhouse.com/competitions/hotel-of-the-week-4",
+      "link": "https://sheerluxe.com/win/2026/11/win-ps750-to-spend-at-mint-velvet",
       "unconfirmed": false
     },
     {
-      "competition": "The Handbook x BON CHARGE",
-      "prize": "Red Light Face Mask worth £275",
-      "entered": "2026-11-29",
-      "closes": "2026-12-03",
+      "competition": "Nina Campbell Christmas giveaway",
+      "prize": "Christmas stocking worth £700+",
+      "entered": "2026-11-19",
+      "closes": "2026-12-10",
       "outcome": "Pending",
-      "link": "https://www.thehandbook.com/win/win-a-bon-charge-red-light-face-mask-worth-275/",
+      "link": "https://shop.ninacampbell.com/pages/nina-campbell-christmas-giveaway",
       "unconfirmed": false
     },
     {
-      "competition": "The Sauce x Arcus",
-      "prize": "1 of 2 £500 dining/drinks tabs, Arcus rooftop Bloomsbury",
-      "entered": "2026-11-25",
-      "closes": "2026-12-03",
+      "competition": "SheerLuxe: Philips Lumea IPL 9900 Pro",
+      "prize": "Philips Lumea IPL 9900 Pro (£700+)",
+      "entered": "2026-11-20",
+      "closes": "2026-12-19",
       "outcome": "Pending",
-      "link": "https://thesaucemag.com/arcus-competition/",
-      "unconfirmed": false
-    },
-    {
-      "competition": "Craghoppers x National Trust Holidays",
-      "prize": "£500 NT holiday + £500 Craghoppers kit",
-      "entered": "2026-11-27",
-      "closes": "2026-12-04",
-      "outcome": "Pending",
-      "link": "https://www.craghoppers.com/competition/",
-      "unconfirmed": false
-    },
-    {
-      "competition": "The Handbook x The Stafford London",
-      "prize": "Michelin-starred Alpine igloo dinner for two + Classic King overnight",
-      "entered": "2026-11-29",
-      "closes": "2026-12-04",
-      "outcome": "Pending",
-      "link": "https://www.thehandbook.com/win/win-a-michelin-starred-dinner-and-overnight-stay-at-this-5-star-hotel/",
-      "unconfirmed": false
-    },
-    {
-      "competition": "Official London Theatre: Matthew Bourne's Cinderella",
-      "prize": "2 tickets at Sadler's Wells + £100 Bellanger voucher",
-      "entered": "2026-11-23",
-      "closes": "2026-12-06",
-      "outcome": "Pending",
-      "link": "https://officiallondontheatre.com/webforms/win-a-pair-of-tickets-to-matthew-bournes-cinderella-plus-a-100-voucher-for-bellanger/",
-      "unconfirmed": false
-    },
-    {
-      "competition": "SheerLuxe: Party Wardrobe (Never Fully Dressed)",
-      "prize": "£500 Never Fully Dressed gift card",
-      "entered": "2026-11-21",
-      "closes": "2026-12-06",
-      "outcome": "Pending",
-      "link": "https://sheerluxe.com/win/2026/11/win-ps500-to-spend-on-your-party-wardrobe",
-      "unconfirmed": false
-    },
-    {
-      "competition": "SheerLuxe: Chelsea Peers",
-      "prize": "£500 gift card",
-      "entered": "2026-11-22",
-      "closes": "2026-12-07",
-      "outcome": "Pending",
-      "link": "https://sheerluxe.com/win/2026/10/win-ps500-to-spend-at-chelsea-peers",
+      "link": "https://sheerluxe.com/win/2026/11/win-a-philips-lumea-ipl-9900-pro",
       "unconfirmed": false
     },
     {
@@ -111,129 +57,12 @@
       "unconfirmed": false
     },
     {
-      "competition": "Good Food Guide x National Trust Holidays",
-      "prize": "£500 National Trust Holidays voucher",
-      "entered": "2026-11-27",
-      "closes": "2026-12-10",
-      "outcome": "Pending",
-      "link": "https://www.thegoodfoodguide.co.uk/section/national-trust-prize-draw",
-      "unconfirmed": false
-    },
-    {
-      "competition": "Nina Campbell Christmas giveaway",
-      "prize": "Christmas stocking worth £700+",
-      "entered": "2026-11-19",
-      "closes": "2026-12-10",
-      "outcome": "Pending",
-      "link": "https://shop.ninacampbell.com/pages/nina-campbell-christmas-giveaway",
-      "unconfirmed": false
-    },
-    {
-      "competition": "Suttons autumn win",
-      "prize": "1 of 2 £300 Suttons vouchers",
-      "entered": "2026-11-27",
-      "closes": "2026-12-10",
-      "outcome": "Pending",
-      "link": "https://www.suttons.co.uk/win26autumn",
-      "unconfirmed": false
-    },
-    {
-      "competition": "Thompson & Morgan autumn win",
-      "prize": "£500 voucher",
-      "entered": "2026-11-26",
-      "closes": "2026-12-10",
-      "outcome": "Pending",
-      "link": "https://www.thompson-morgan.com/autumn26win",
-      "unconfirmed": false
-    },
-    {
-      "competition": "Foodism: Indri Trini single malt whisky gift set",
-      "prize": "Whisky gift set + 2 glasses",
-      "entered": "2026-11-30",
-      "closes": "2026-12-11",
-      "outcome": "Pending",
-      "link": "https://foodism.co.uk/competition/win-indri-single-malt/",
-      "unconfirmed": false
-    },
-    {
-      "competition": "SciFiNow: Interview With The Vampire S1-3 Blu-ray",
-      "prize": "Blu-ray box set",
-      "entered": "2026-11-30",
-      "closes": "2026-12-12",
-      "outcome": "Pending",
-      "link": "https://www.scifinow.co.uk/competitions/win-interview-with-the-vampire-seasons-1-3-on-blu-ray",
-      "unconfirmed": false
-    },
-    {
-      "competition": "Official London Theatre: The Choir of Man tickets",
-      "prize": "Pair of tickets to The Choir of Man (1 of 2 pairs)",
-      "entered": "2026-12-02",
-      "closes": "2026-12-13",
-      "outcome": "Pending",
-      "link": "https://officiallondontheatre.com/webforms/win-one-of-two-pairs-of-tickets-to-the-choir-of-man/",
-      "unconfirmed": false
-    },
-    {
       "competition": "SheerLuxe: Fenty Beauty",
       "prize": "£750 of Fenty Beauty products",
       "entered": "2026-11-20",
       "closes": "2026-12-14",
       "outcome": "Pending",
       "link": "https://sheerluxe.com/win/2026/11/win-ps750-worth-of-fenty-beauty-products",
-      "unconfirmed": false
-    },
-    {
-      "competition": "High Life North: January date night at The Ivy Asia, Newcastle",
-      "prize": "Dinner and drinks for 2 (£300)",
-      "entered": "2026-11-19",
-      "closes": "2026-12-16",
-      "outcome": "Pending",
-      "link": "https://highlifenorth.com/competitions/win-a-january-date-night-at-the-ivy-asia-newcastle",
-      "unconfirmed": false
-    },
-    {
-      "competition": "SBS Hair: Samsung 65\" 4K Smart TV",
-      "prize": "Samsung 65\" 4K TV worth £450+",
-      "entered": "2026-11-28",
-      "closes": "2026-12-16",
-      "outcome": "Pending",
-      "link": "https://sbs-hair.com/christmas-competition-26-win-a-samsung-4k-tv",
-      "unconfirmed": false
-    },
-    {
-      "competition": "High Life North: Sanco bottomless pizza voucher",
-      "prize": "£100 Sanco voucher (Newcastle)",
-      "entered": "2026-11-27",
-      "closes": "2026-12-18",
-      "outcome": "Pending",
-      "link": "https://highlifenorth.com/competitions/win-a-100-sanco-bottomless-pizza-voucher",
-      "unconfirmed": false
-    },
-    {
-      "competition": "SheerLuxe: ICONIC LONDON",
-      "prize": "£500 gift voucher",
-      "entered": "2026-11-22",
-      "closes": "2026-12-18",
-      "outcome": "Pending",
-      "link": "https://sheerluxe.com/win/2026/11/win-ps500-to-spend-at-iconic-london",
-      "unconfirmed": false
-    },
-    {
-      "competition": "SheerLuxe: Philips Lumea IPL 9900 Pro",
-      "prize": "Philips Lumea IPL 9900 Pro (£700+)",
-      "entered": "2026-11-20",
-      "closes": "2026-12-19",
-      "outcome": "Pending",
-      "link": "https://sheerluxe.com/win/2026/11/win-a-philips-lumea-ipl-9900-pro",
-      "unconfirmed": false
-    },
-    {
-      "competition": "Audley Travel travel voucher",
-      "prize": "£10,000 travel voucher",
-      "entered": "2026-11-27",
-      "closes": "2026-12-20",
-      "outcome": "Pending",
-      "link": "https://www.audleytravel.com/blog/competition",
       "unconfirmed": false
     },
     {
@@ -246,39 +75,21 @@
       "unconfirmed": false
     },
     {
-      "competition": "The Handbook x Hell's Kitchen",
-      "prize": "VIP dining experience for four at The Cumberland",
-      "entered": "2026-11-29",
-      "closes": "2026-12-22",
+      "competition": "SheerLuxe: Party Wardrobe (Never Fully Dressed)",
+      "prize": "£500 Never Fully Dressed gift card",
+      "entered": "2026-11-21",
+      "closes": "2026-12-06",
       "outcome": "Pending",
-      "link": "https://www.thehandbook.com/win/win-the-ultimate-hells-kitchen-experience/",
-      "unconfirmed": true
-    },
-    {
-      "competition": "Laptops Direct Christmas tech bundles",
-      "prize": "3 tech bundles (c. £1,700–£2,290)",
-      "entered": "2026-11-30",
-      "closes": "2026-12-25",
-      "outcome": "Pending",
-      "link": "https://www.laptopsdirect.co.uk/content/competitions",
-      "unconfirmed": true
-    },
-    {
-      "competition": "The Handbook x Coppa Club",
-      "prize": "Winter wellness escape for two (2 nights The Swan at Streatley + wellness)",
-      "entered": "2026-11-29",
-      "closes": "2026-12-25",
-      "outcome": "Pending",
-      "link": "https://www.thehandbook.com/win/win-a-luxury-winter-wellness-escape-for-two/",
+      "link": "https://sheerluxe.com/win/2026/11/win-ps500-to-spend-on-your-party-wardrobe",
       "unconfirmed": false
     },
     {
-      "competition": "SheerLuxe: Mint Velvet",
-      "prize": "£750 gift card",
-      "entered": "2026-11-19",
-      "closes": "2026-12-27",
+      "competition": "SheerLuxe: ICONIC LONDON",
+      "prize": "£500 gift voucher",
+      "entered": "2026-11-22",
+      "closes": "2026-12-18",
       "outcome": "Pending",
-      "link": "https://sheerluxe.com/win/2026/11/win-ps750-to-spend-at-mint-velvet",
+      "link": "https://sheerluxe.com/win/2026/11/win-ps500-to-spend-at-iconic-london",
       "unconfirmed": false
     },
     {
@@ -291,48 +102,21 @@
       "unconfirmed": false
     },
     {
-      "competition": "The Handbook x Kimpton Los Monteros Marbella",
-      "prize": "2-night stay for two in Marbella + dinner and cocktails (worth £1,350)",
-      "entered": "2026-12-02",
-      "closes": "2026-12-30",
-      "outcome": "Pending",
-      "link": "https://www.thehandbook.com/win/win-a-2-night-luxury-escape-to-marbella/",
-      "unconfirmed": false
-    },
-    {
-      "competition": "Jim Lawrence monthly draw",
-      "prize": "£500 gift voucher",
-      "entered": "2026-11-26",
-      "closes": "2026-12-31",
-      "outcome": "Pending",
-      "link": "https://www.jim-lawrence.co.uk/page/competitions",
-      "unconfirmed": false
-    },
-    {
-      "competition": "LANX £1,000 footwear",
-      "prize": "£1,000 of footwear",
-      "entered": "2026-11-26",
-      "closes": "2026-12-31",
-      "outcome": "Pending",
-      "link": "https://lanxshoes.com/pages/win-1000-worth-of-lanx",
-      "unconfirmed": false
-    },
-    {
-      "competition": "Switzerland Tourism winter in the cities",
-      "prize": "3 nights for 2 half board + SWISS flights (La Chaux-de-Fonds/St Gallen/Lugano)",
-      "entered": "2026-11-25",
-      "closes": "2026-12-31",
-      "outcome": "Pending",
-      "link": "https://www.myswitzerland.com/en-gb/microsites/international/winter-in-the-cities/competition/",
-      "unconfirmed": false
-    },
-    {
       "competition": "SheerLuxe: Free People",
       "prize": "£500 voucher",
       "entered": "2026-11-22",
       "closes": "2027-01-01",
       "outcome": "Pending",
       "link": "https://sheerluxe.com/win/2026/11/win-ps500-to-spend-at-free-people",
+      "unconfirmed": false
+    },
+    {
+      "competition": "SheerLuxe: Chelsea Peers",
+      "prize": "£500 gift card",
+      "entered": "2026-11-22",
+      "closes": "2026-12-07",
+      "outcome": "Pending",
+      "link": "https://sheerluxe.com/win/2026/10/win-ps500-to-spend-at-chelsea-peers",
       "unconfirmed": false
     },
     {
@@ -345,6 +129,24 @@
       "unconfirmed": false
     },
     {
+      "competition": "Official London Theatre: Matthew Bourne's Cinderella",
+      "prize": "2 tickets at Sadler's Wells + £100 Bellanger voucher",
+      "entered": "2026-11-23",
+      "closes": "2026-12-06",
+      "outcome": "Pending",
+      "link": "https://officiallondontheatre.com/webforms/win-a-pair-of-tickets-to-matthew-bournes-cinderella-plus-a-100-voucher-for-bellanger/",
+      "unconfirmed": false
+    },
+    {
+      "competition": "Switzerland Tourism winter in the cities",
+      "prize": "3 nights for 2 half board + SWISS flights (La Chaux-de-Fonds/St Gallen/Lugano)",
+      "entered": "2026-11-25",
+      "closes": "2026-12-31",
+      "outcome": "Pending",
+      "link": "https://www.myswitzerland.com/en-gb/microsites/international/winter-in-the-cities/competition/",
+      "unconfirmed": false
+    },
+    {
       "competition": "Visit Bristol foodie break",
       "prize": "Moxy Bristol night B&B for 2, food tour, Colonnade meal",
       "entered": "2026-11-25",
@@ -354,21 +156,66 @@
       "unconfirmed": false
     },
     {
-      "competition": "High Life North: Sandsend Retreats cottage stay",
-      "prize": "Overnight stay for two, East Hampton cottage, Sandsend (worth £400+)",
-      "entered": "2026-12-02",
-      "closes": "2027-01-05",
+      "competition": "Jim Lawrence monthly draw",
+      "prize": "£500 gift voucher",
+      "entered": "2026-11-26",
+      "closes": "2026-12-31",
       "outcome": "Pending",
-      "link": "https://highlifenorth.com/competitions/win-a-sandsend-retreats-luxury-cottage-stay-worth-over-400",
+      "link": "https://www.jim-lawrence.co.uk/page/competitions",
       "unconfirmed": false
     },
     {
-      "competition": "The Handbook x Charlotte Tilbury advent calendar",
-      "prize": "Advent calendar worth £170",
-      "entered": "2026-11-30",
-      "closes": "2027-01-18",
+      "competition": "Thompson & Morgan autumn win",
+      "prize": "£500 voucher",
+      "entered": "2026-11-26",
+      "closes": "2026-12-10",
       "outcome": "Pending",
-      "link": "https://www.thehandbook.com/win/win-charlotte-tilburys-hollywood-beauty-wonderland-advent-calendar-worth-170/",
+      "link": "https://www.thompson-morgan.com/autumn26win",
+      "unconfirmed": false
+    },
+    {
+      "competition": "LANX £1,000 footwear",
+      "prize": "£1,000 of footwear",
+      "entered": "2026-11-26",
+      "closes": "2026-12-31",
+      "outcome": "Pending",
+      "link": "https://lanxshoes.com/pages/win-1000-worth-of-lanx",
+      "unconfirmed": false
+    },
+    {
+      "competition": "High Life North: Sanco bottomless pizza voucher",
+      "prize": "£100 Sanco voucher (Newcastle)",
+      "entered": "2026-11-27",
+      "closes": "2026-12-18",
+      "outcome": "Pending",
+      "link": "https://highlifenorth.com/competitions/win-a-100-sanco-bottomless-pizza-voucher",
+      "unconfirmed": false
+    },
+    {
+      "competition": "Good Food Guide x National Trust Holidays",
+      "prize": "£500 National Trust Holidays voucher",
+      "entered": "2026-11-27",
+      "closes": "2026-12-10",
+      "outcome": "Pending",
+      "link": "https://www.thegoodfoodguide.co.uk/section/national-trust-prize-draw",
+      "unconfirmed": false
+    },
+    {
+      "competition": "Suttons autumn win",
+      "prize": "1 of 2 £300 Suttons vouchers",
+      "entered": "2026-11-27",
+      "closes": "2026-12-10",
+      "outcome": "Pending",
+      "link": "https://www.suttons.co.uk/win26autumn",
+      "unconfirmed": false
+    },
+    {
+      "competition": "Audley Travel travel voucher",
+      "prize": "£10,000 travel voucher",
+      "entered": "2026-11-27",
+      "closes": "2026-12-20",
+      "outcome": "Pending",
+      "link": "https://www.audleytravel.com/blog/competition",
       "unconfirmed": false
     },
     {
@@ -381,12 +228,102 @@
       "unconfirmed": false
     },
     {
+      "competition": "SBS Hair: Samsung 65\" 4K Smart TV",
+      "prize": "Samsung 65\" 4K TV worth £450+",
+      "entered": "2026-11-28",
+      "closes": "2026-12-16",
+      "outcome": "Pending",
+      "link": "https://sbs-hair.com/christmas-competition-26-win-a-samsung-4k-tv",
+      "unconfirmed": false
+    },
+    {
+      "competition": "The Handbook x Hell’s Kitchen",
+      "prize": "VIP dining experience for four at The Cumberland",
+      "entered": "2026-11-29",
+      "closes": "2026-12-22",
+      "outcome": "Pending",
+      "link": "https://www.thehandbook.com/win/win-the-ultimate-hells-kitchen-experience/",
+      "unconfirmed": false
+    },
+    {
+      "competition": "The Handbook x Coppa Club",
+      "prize": "Winter wellness escape for two (2 nights The Swan at Streatley + wellness)",
+      "entered": "2026-11-29",
+      "closes": "2026-12-25",
+      "outcome": "Pending",
+      "link": "https://www.thehandbook.com/win/win-a-luxury-winter-wellness-escape-for-two/",
+      "unconfirmed": false
+    },
+    {
+      "competition": "The Handbook x Charlotte Tilbury advent calendar",
+      "prize": "Advent calendar worth £170",
+      "entered": "2026-11-30",
+      "closes": "2027-01-18",
+      "outcome": "Pending",
+      "link": "https://www.thehandbook.com/win/win-charlotte-tilburys-hollywood-beauty-wonderland-advent-calendar-worth-170/",
+      "unconfirmed": false
+    },
+    {
+      "competition": "SciFiNow: Interview With The Vampire S1-3 Blu-ray",
+      "prize": "Blu-ray box set",
+      "entered": "2026-11-30",
+      "closes": "2026-12-12",
+      "outcome": "Pending",
+      "link": "https://www.scifinow.co.uk/competitions/win-interview-with-the-vampire-seasons-1-3-on-blu-ray",
+      "unconfirmed": false
+    },
+    {
+      "competition": "Foodism: Indri Trini single malt whisky gift set",
+      "prize": "Whisky gift set + 2 glasses",
+      "entered": "2026-11-30",
+      "closes": "2026-12-11",
+      "outcome": "Pending",
+      "link": "https://foodism.co.uk/competition/win-indri-single-malt/",
+      "unconfirmed": false
+    },
+    {
+      "competition": "Laptops Direct Christmas tech bundles",
+      "prize": "3 tech bundles (c. £1,700–£2,290)",
+      "entered": "2026-11-30",
+      "closes": "2026-12-25",
+      "outcome": "Pending",
+      "link": "https://www.laptopsdirect.co.uk/content/competitions",
+      "unconfirmed": false
+    },
+    {
       "competition": "Cruise Collective: Azamara Greek cruise",
       "prize": "7-night Greek Intensive cruise for two (£7,078), sails 9–16 Oct 2027",
       "entered": "2026-12-01",
       "closes": "2027-02-01",
       "outcome": "Pending",
       "link": "https://www.cruise-collective.com/competition/win-a-7-night-greek-intensive-cruise-with-azamara-cruises",
+      "unconfirmed": false
+    },
+    {
+      "competition": "High Life North: Sandsend Retreats cottage stay",
+      "prize": "Overnight stay for two, East Hampton cottage, Sandsend (worth £400+)",
+      "entered": "2026-12-02",
+      "closes": "2027-01-05",
+      "outcome": "Pending",
+      "link": "https://highlifenorth.com/competitions/win-a-sandsend-retreats-luxury-cottage-stay-worth-over-400",
+      "unconfirmed": false
+    },
+    {
+      "competition": "Official London Theatre: The Choir of Man tickets",
+      "prize": "Pair of tickets to The Choir of Man (1 of 2 pairs)",
+      "entered": "2026-12-02",
+      "closes": "2026-12-13",
+      "outcome": "Pending",
+      "link": "https://officiallondontheatre.com/webforms/win-one-of-two-pairs-of-tickets-to-the-choir-of-man/",
+      "unconfirmed": false
+    },
+    {
+      "competition": "The Handbook x Kimpton Los Monteros Marbella",
+      "prize": "2-night stay for two in Marbella + dinner and cocktails (worth £1,350)",
+      "entered": "2026-12-02",
+      "closes": "2026-12-30",
+      "outcome": "Pending",
+      "link": "https://www.thehandbook.com/win/win-a-2-night-luxury-escape-to-marbella/",
       "unconfirmed": false
     },
     {
@@ -417,12 +354,129 @@
       "unconfirmed": false
     },
     {
-      "competition": "Visit Lake District Christmas advent day 2",
-      "prize": "Day 2 prize: Shed One gin + tonic cordial",
+      "competition": "Visit Lake District Christmas advent",
+      "prize": "Daily prizes (e.g. day 2 Shed One gin + tonic cordial)",
       "entered": "2026-12-02",
       "closes": "2027-01-03",
       "outcome": "Pending",
       "link": "https://www.visitlakedistrictchristmas.com/day-2/",
+      "unconfirmed": false
+    },
+    {
+      "competition": "Shade Station x GANT",
+      "prize": "Luxury GANT gift",
+      "entered": "2026-12-03",
+      "closes": "2026-12-13",
+      "outcome": "Pending",
+      "link": "https://www.shadestation.co.uk/campaign/gant-aw26.html",
+      "unconfirmed": false
+    },
+    {
+      "competition": "The Royal Mint: Lord of the Rings 50p pair",
+      "prize": "Fellowship of the Ring silver Proof Colour 50p pair",
+      "entered": "2026-12-03",
+      "closes": "2026-12-10",
+      "outcome": "Pending",
+      "link": "https://www.royalmint.com/shop/limited-editions/the-lord-of-the-rings/the-fellowship-of-the-ring/competition",
+      "unconfirmed": false
+    },
+    {
+      "competition": "Whistlefish x Celtic & Co Christmas Competition",
+      "prize": "£250 Whistlefish voucher + £250 Celtic & Co voucher + blanket + 2 pairs of slippers",
+      "entered": "2026-12-03",
+      "closes": "2026-12-31",
+      "outcome": "Pending",
+      "link": "https://whistlefish.com/pages/christmas-competition",
+      "unconfirmed": false
+    },
+    {
+      "competition": "Active Traveller: Croatia short break",
+      "prize": "Short break in Dubrovnik & Neretva County + Osprey pack + £250 Ellis Brigham voucher",
+      "entered": "2026-12-03",
+      "closes": "2026-12-15",
+      "outcome": "Pending",
+      "link": "https://www.active-traveller.com/competitions/win-short-break-croatia-dubrovnik-osprey-ellis-brigham",
+      "unconfirmed": false
+    },
+    {
+      "competition": "Cotswolds Concierge x The Feathered Nest Inn",
+      "prize": "Dinner, bed and breakfast for two (Nether Westcote)",
+      "entered": "2026-12-03",
+      "closes": "2026-12-16",
+      "outcome": "Pending",
+      "link": "https://www.cotswoldsconcierge.co.uk/win-a-fabulous-stay-with-dinner-at-the-feathered-nest-inn/",
+      "unconfirmed": false
+    },
+    {
+      "competition": "The Handbook x The Ribbon Box: Bamford Geranium hamper",
+      "prize": "Bamford Geranium hamper worth £250",
+      "entered": "2026-12-04",
+      "closes": "2027-02-08",
+      "outcome": "Pending",
+      "link": "https://www.thehandbook.com/win/festive-giveaway-win-a-luxury-bamford-geranium-hamper/",
+      "unconfirmed": false
+    },
+    {
+      "competition": "Cornwall Hotel Collection: Ultimate Cornwall Escape",
+      "prize": "Four one-night stays for two with breakfast (The Atlantic, The Alverton, The Greenbank, The Falmouth) + £500 Seasalt gift card + GWR return travel for two",
+      "entered": "2026-12-04",
+      "closes": "2026-12-31",
+      "outcome": "Pending",
+      "link": "https://cornwallhotelcollection.co.uk/win/",
+      "unconfirmed": false
+    },
+    {
+      "competition": "Printerinks: year's supply of ink (December draw)",
+      "prize": "£100 Printerinks voucher",
+      "entered": "2026-12-04",
+      "closes": "2026-12-31",
+      "outcome": "Pending",
+      "link": "https://www.printerinks.com/win-years-supply-ink-2012.aspx",
+      "unconfirmed": true
+    },
+    {
+      "competition": "The Sauce x Pan Pacific London",
+      "prize": "Champagne afternoon tea for four (Ginger Lily) + Taittinger",
+      "entered": "2026-12-04",
+      "closes": "2026-12-14",
+      "outcome": "Pending",
+      "link": "https://thesaucemag.com/pan-pacific-london-competition-7/",
+      "unconfirmed": false
+    },
+    {
+      "competition": "Visit Lake District Christmas advent: Day 4",
+      "prize": "E-bike hire for two at Lowther Castle",
+      "entered": "2026-12-04",
+      "closes": "2027-01-03",
+      "outcome": "Pending",
+      "link": "https://www.visitlakedistrictchristmas.com/day-4/",
+      "unconfirmed": false
+    },
+    {
+      "competition": "SheerLuxe: THE GO-TO",
+      "prize": "£550 to spend at THE GO-TO",
+      "entered": "2026-12-04",
+      "closes": "2027-01-15",
+      "outcome": "Pending",
+      "link": "https://sheerluxe.com/win/2026/12/win-ps550-to-spend-at-the-go-to",
+      "unconfirmed": false
+    },
+    {
+      "competition": "Ocean World Travel: Win a Cruise",
+      "prize": "3-night P&O Ventura balcony cruise to Bruges for two (departs 22 Jan 2028)",
+      "entered": "2026-12-04",
+      "closes": "2027-03-31",
+      "outcome": "Pending",
+      "link": "https://www.oceanworldtravel.com/win-a-cruise/",
+      "unconfirmed": false
+    },
+    {
+      "competition": "The Handbook x Taj 51 Buckingham Gate",
+      "prize": "Midsummer Night's Dream afternoon tea for two at Kona, Taj 51 (worth £170)",
+      "entered": "2026-12-05",
+      "closes": "",
+      "outcome": "Pending",
+      "link": "https://www.thehandbook.com/win/win-a-luxury-170-afternoon-tea-for-two-at-taj-51-buckingham-gate/",
       "unconfirmed": false
     }
   ]
